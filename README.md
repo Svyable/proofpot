@@ -1,4 +1,4 @@
-# LeanPot — annual university frontier & integrity competition
+# ProofPot — annual university frontier & integrity competition
 
 **Mission.** Once a year, rank universities on two separately-awarded lanes, from
 public, replayable evidence only:
@@ -44,7 +44,7 @@ snapshot. If it cannot be replayed, it is labelled **CLAIM** and scores zero.
 
 ## Prizes
 
-- Frontier lane: **The LeanPot** (trophy) + funded formalization residency for
+- Frontier lane: **The ProofPot** (trophy) + funded formalization residency for
   the winning lab's next result; prize money to open-access/replication fund
   in winner's name.
 - Integrity lane: no cash to the institution. "Award" is a published
@@ -57,7 +57,8 @@ snapshot. If it cannot be replayed, it is labelled **CLAIM** and scores zero.
 - `METHODOLOGY.md` — scoring rubric, evidence tiers, fraud-signal taxonomy
 - `data/sample_scores.csv` — synthetic prototype data
 - `docs/index.html` — scoreboard page prototype
-- `scripts/check_leanpot.py` — checker: rubric arithmetic, label discipline,
+- `BOSTON.md` + `data/boston_pilot.csv` — Boston six pilot
+- `scripts/check_proofpot.py` — checker: rubric arithmetic, label discipline,
   falsifier controls (unverified allegation must score zero / be rejected)
 
 Status: prototype staked Dec 13, 2026. Not yet scoring real institutions.

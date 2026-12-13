@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""LeanPot checker: rubric arithmetic + label discipline + falsifiers.
+"""ProofPot checker: rubric arithmetic + label discipline + falsifiers.
 Guards must survive python3 -O: explicit checks, no bare assert reliance."""
 import csv, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -56,7 +56,19 @@ def main():
         print(f"{name}: frontier={f:.0f}/100 integrity={i:.0f}/100")
     print(f"Frontier winner (synthetic): {frontier_winner[0]} {frontier_winner[1]:.0f}")
     print(f"Integrity-lane winner (synthetic): {integrity_winner[0]} {integrity_winner[2]:.0f}")
-    print("PASS leanpot checker (4 falsifier mutants rejected)")
+    check_boston()
+    print("PASS proofpot checker (4 falsifier mutants rejected)")
+
+def check_boston():
+    rows=list(csv.DictReader(open(ROOT/"data/boston_pilot.csv")))
+    names=[r["institution"] for r in rows]
+    expected=["Harvard","MIT","Boston University","Northeastern","Tufts","Boston College"]
+    if names!=expected: fail(f"Boston cohort mismatch {names}")
+    if any("Berklee" in n for n in names): fail("Berklee must be excluded from pilot")
+    for r in rows:
+        if int(r["tier3_packets_found_initial_scan"])>0 and r["label"]!="adjudicated":
+            fail(f"{r['institution']} Tier3 packets without adjudicated label")
+    print("PASS Boston six cohort (Berklee excluded)")
 
 if __name__=="__main__":
     main()

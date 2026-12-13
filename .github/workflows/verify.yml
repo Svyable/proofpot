@@ -5,5 +5,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/check_leanpot.py
-      - run: python3 -O scripts/check_leanpot.py
+      - run: python3 scripts/check_proofpot.py
+      - run: python3 -O scripts/check_proofpot.py

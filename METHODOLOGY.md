@@ -1,4 +1,4 @@
-# LeanPot methodology v0.1 (prototype)
+# ProofPot methodology v0.1 (prototype)
 
 ## Frontier lane scoring (per institution, per year, cap-normalized)
 
