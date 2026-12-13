@@ -1,0 +1,7 @@
+institution,frontier_verified,frontier_registry,frontier_progress,frontier_openness,frontier_impact,integrity_retractions,integrity_findings,integrity_papermill,integrity_repeat,correction_culture,label
+University A (synthetic),28,14,18,13,17,0,0,0,0,6,PURE
+University B (synthetic),22,12,16,14,15,4,0,0,0,9,adjudicated
+University C (synthetic),12,8,10,9,11,18,12,6,5,2,adjudicated
+University D (synthetic),18,10,14,12,13,2,0,0,0,11,adjudicated
+University E (synthetic),8,5,7,6,9,30,20,12,10,1,adjudicated
+University F (synthetic),25,13,17,15,16,0,0,0,0,8,PURE
